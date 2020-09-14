@@ -11,3 +11,5 @@ What is my contribution towards the team’s use of Scrum? 
 I have helped by adding userstories, and pushing for defining data models for some basic structures to make sure that won't slow ous down since it's important to know for many. Even if it could change later it's still good to discuss what should be for now.
 What is my contribution towards the team’s deliveries? 
 I've contributed in the meetings, making the reflection, making the datamodel for trips, suggested user stories to get our first sprint ready to work on. I also know how to push and pull hello world to github. 
+
+Vecka 3:
