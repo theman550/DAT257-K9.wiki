@@ -1,4 +1,4 @@
-4/9 
+**4/9**
 
 * what do I want to learn or understand better? 
 
@@ -21,18 +21,22 @@ Not much this week. I’ve started thinking about the first mockup design; such 
 
  
 
-11/9 
+**11/9**
 
-* what do I want to learn or understand better? 
+* what do I want to learn or understand better?
+
 Learn more about React’s state management. Which is something we’re looking into more this week. 
 
-* how can I help someone else, or the entire team, to learn something new? 
+* how can I help someone else, or the entire team, to learn something new?
+
 I plan to do some pair programming with team members later on, once our team gets somewhat familiar with React. 
 
-* what is my contribution towards the team’s use of Scrum? 
+* what is my contribution towards the team’s use of Scrum?
+
 Adding user stories and breaking down epics in our meetings. 
 
-* what is my contribution towards the team’s deliveries? 
+* what is my contribution towards the team’s deliveries?
+
 Currently, establishing design guidelines through my design mockups. Later this week, I will write a trip card component and write a page retrieving all trips and displaying them as these cards. 
 
  
