@@ -1,1 +1,7 @@
-a
+**Week 1:**
+
+I want to learn more about agile project management system, I want to improve my skills in working with a team. This is the largest team I have ever worked with during my studies with 7 people working together. I think it is a perfect opportunity to improve teamwork. I think scrum makes it easier to break down the project into smaller parts, which makes the goal easier to achieve. It also helps with the information and how we distribute it. My first goal is to participate in all group meetings and contribute with the time we have agreed on in the contract.
+
+**Week 2:**
+
+Like last week, I have the same learning goals and I have the same goals to get there. Since last week, I have gained more knowledge about Scrum, mostly through lectures but also my own learning. In relation to Scrum, we have  made many direct progress, we have discussed what we want to do, how we should do it, and what we should do in the next step, we broke down epics and added many user stories ,this will become clearer and I will be able to contribute more directly to the scrum process. In relation to the remaining work, I have been involved in producing a social contract and team reflection, every member in the team has taken one story to implement and I took mine,  I have been involved in all meetings with my team. I hope to be able to contribute as much in the time to come and I will do this by constantly knowing what to do and from there take the initiative on how it should be done.
