@@ -26,3 +26,18 @@ o	This week I acted as the scrum master and guided us through the meeting. I try
 •	**what is my contribution towards the team’s deliveries?**
 o	I did the server-side code for the hello-world functionality, which included configuring the LAMP server, setting up the database and make a rudimentary representation of a trip from which I then read a trip and forwarded it to frontend. I also set up the server to automatically pull data from the git repo whenever something is pushed to master.
 o	Next week I will focus on getting the database more robust, with correct data types. 
+
+Week 3:
+•	**what do I want to learn or understand better?**
+o	We still need to get better at the scrum-process and how to divide tasks so that they make sense and give a clear sense of what we need to do and what the priorities are.
+o       We had far too many tasks this week
+
+•	**how can I help someone else, or the entire team, to learn something new?**
+o	Same as last week, I’m happy to help where I can. 
+
+•	**what is my contribution towards the team’s use of Scrum?**
+o	Overall input to stories and tasks, try to get better at defining tasks on a lower level. 
+
+•	**what is my contribution towards the team’s deliveries?**
+o	I did the server-side code for reading some database-entries and delivering them to the frontend with proper headers and formatting. I also set up remote access to the database in order for us to more easily run our own, local servers during testing. This took much more time than expected because of unknown errors when trying to add users to the database and grant them permissions.
+o	Next week I will focus on getting message handling up and running properly and conforming our server to a REST-environment. 
