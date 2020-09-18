@@ -23,4 +23,7 @@ How can I help someone else, or the entire team, to learn something ne
 Me and Jacob is working with php/sql and we're at a similiar level. But everyone knows different things and we have meetings and talk alot and discuss alot and then in theese meetings I can help him learn something that i've learned and the other way around at this point.
 
 What is my contribution towards the team’s use of Scrum? 
-I've contributed by addings tasks and discussing/reflecting about what tasks should be done or moved forward in time. This week we have decided to keep alot of the past user stories and focusing on fixing the user stories with the highest priority before moving on. 
+I've contributed by addings tasks and discussing/reflecting about what tasks should be done or moved forward in time. This week we have decided to keep alot of the past user stories and focusing on fixing the user stories with the highest priority before moving on. We also discussed and decided to move some user stories back in time.
+
+What is my contribution towards the team’s deliveries? 
+I've contributed by attending all the meetings and discussing with our TA. I've been working on the database structure for Resa and Users table in our database. I've discussed alot about the strcuture we should use for backend with Jacob and we have had a few meetings to discuss further and talked in chats aswell. I have reviewed code and discussed/proposed changes and additions in general. I've done php code to handle adding Users to database, valiadating email and passwords. I've worked with adding a trip to database aswell and also reviewed all code that Jacob have uploaded to github.
