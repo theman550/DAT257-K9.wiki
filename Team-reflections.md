@@ -1,5 +1,86 @@
 # Team reflections
 
+
+## Week 3
+
+Week 3: 
+
+Customer Value and Scope 
+
+the chosen scope of the application under development including the priority of features and for whom you are creating value 
+
+We realised that we should focus more on user stories with higher priority and not work on too many different user stories simultaneously and rather focus on doing one or very few user stories properly. 
+
+the success criteria for the team in terms of what you want to achieve within the project (this can include the application, but also your learning outcomes, your teamwork, or your effort) 
+
+The success critera is the same as last week. 
+
+your user stories in terms of using a standard pattern, acceptance criteria, task breakdown and effort estimation and how this influenced the way you worked and created value 
+
+Some of us felt that there was to much to do this sprint, so we decided to scale down a bit. We wrote more clear tasks for the next sprint. 
+
+your acceptance tests, such as how they were performed, with whom, and which value they provided for you and the other stakeholders 
+
+Same as last week. 
+
+the three KPIs you use for monitoring your progress and how you use them to improve your process 
+
+Same as last week although we have decided to calculate our user-stories KPI a bit differently. Now we calculate then percentage of tasks that were completed multiplied with the estimated points for that user stories and then we add together the values for all user stories.  
+
+Social Contract and Effort 
+
+your social contract (Links to an external site.), i.e., the rules that define how you work together as a team, how it influenced your work, and how it evolved during the project (this means, of course, you should create one in the first week and continuously update it when the need arrives) 
+
+We created a social contract the first week and submitted it to our repo. The social contract was then considered a work In progress and included means of communicating.  
+
+If the group members or if the supervisor deems changes necessary we will expand the contract. So far no changes have been put forward but it is something the group should bring up in the next meeting with the supervisor.  
+
+the time you have spent on the course and how it relates to what you delivered (so keep track of your hours so you can describe the current situation) 
+
+We spent some time and things were done. 
+
+Design decisions and product structure 
+
+how your design decisions (e.g., choice of APIs, architecture patterns, behaviour) support customer value 
+
+Same as last week essentially. The frontend team have started to work with a module called “styled-components”. “styled-components” is more-or-less an abstraction over CSS which helps keep code DRY. Furthermore, it simplifies reusing existing styles in different components. 
+
+which technical documentation you use and why (e.g. use cases, interaction diagrams, class diagrams, domain models or component diagrams, text documents) 
+
+About the same as last week. Except Jacob has filled in a spreadsheet over the possible API endpoints which we intend to use until the API is fully REST. This week we plan to incorporate these endpoints in a global configuration on the frontend. The spreadsheet along with the configuration will eventually save us time since we no longer will have to explicitly communicate endpoints and their expected inputs/outputs. 
+
+how you use and update your documentation throughout the sprints 
+
+About the same as last week, we use our documentation to make sure communication between frontend/backend is done correctly and we have updated our documentation to contain an extra excel document to keep track of functions, urls, error codes and a few other data points. 
+
+how you ensure code quality and enforce coding standards  
+
+See last week, we ensure code quality by doing test for our work before we push it to  the master and use eslint as well.  
+
+Application of Scrum 
+
+the roles you have used within the team and their impact on your work 
+
+See last week, we have added a new role PR responsible, which assigned to two members, the main task is to review the code, ensure that the code meets the standard requirement, and discuss the potential modification, then merge it with the main part of the project (master). 
+
+To have such a role like PR is very important for the team and it improves our work by reducing the bugs, and don’t block the other member to stuck with errors made by other members, as summary it speeds up the code review and considered as the last defend line before approving the code  
+
+the agile practices you have used and their impact on your work 
+
+Test driven development: it’s hard to see the value of this now, but hopefully it will prove to be valuable later when more code is added. 
+
+the sprint review and how it relates to your scope and customer value (Did you have a PO, if yes, who?, if no, how did you carry out the review? Did the review result in a re-prioritisation of user stories? How did the reviews relate to your DoD? Did the feedback change your way of working?) 
+
+We didn’t have a product owner. We decided to continue working on the same user stories and just add tasks to those because we felt we worked more horizontally than vertically, relating to the cake-metafor. 
+
+best practices for learning and using new tools and technologies (IDEs, version control, scrum boards etc.; do not only describe which tools you used but focus on how you developed the expertise to use them) 
+
+We focused a lot on getting continuous integration and deployment to work this week. CI now checks code formatting and runs all tests each time a pull request is made. 
+
+relation to literature and guest lectures (how do your reflections relate to what others have to say?) 
+
+We didn’t have any lectures this week, but read up a bit on the agile practices to see if we’re doing right. 
+
 ## Week 2
 * Customer Value and Scope 
 
@@ -104,83 +185,3 @@ the agile practices you have used and their impact on your work
 We have decided to use the Agile iterative development. 
 
 Agile method shows us a new definition of project managing. It determines a project scope and defines products owner requirement by thinking from the product owner perspective, it helps the team to overcome the obstacles, and getting rabid feedback from each other. 
-
-## Week 3
-
-Week 3: 
-
-Customer Value and Scope 
-
-the chosen scope of the application under development including the priority of features and for whom you are creating value 
-
-We realised that we should focus more on user stories with higher priority and not work on too many different user stories simultaneously and rather focus on doing one or very few user stories properly. 
-
-the success criteria for the team in terms of what you want to achieve within the project (this can include the application, but also your learning outcomes, your teamwork, or your effort) 
-
-The success critera is the same as last week. 
-
-your user stories in terms of using a standard pattern, acceptance criteria, task breakdown and effort estimation and how this influenced the way you worked and created value 
-
-Some of us felt that there was to much to do this sprint, so we decided to scale down a bit. We wrote more clear tasks for the next sprint. 
-
-your acceptance tests, such as how they were performed, with whom, and which value they provided for you and the other stakeholders 
-
-Same as last week. 
-
-the three KPIs you use for monitoring your progress and how you use them to improve your process 
-
-Same as last week although we have decided to calculate our user-stories KPI a bit differently. Now we calculate then percentage of tasks that were completed multiplied with the estimated points for that user stories and then we add together the values for all user stories.  
-
-Social Contract and Effort 
-
-your social contract (Links to an external site.), i.e., the rules that define how you work together as a team, how it influenced your work, and how it evolved during the project (this means, of course, you should create one in the first week and continuously update it when the need arrives) 
-
-We created a social contract the first week and submitted it to our repo. The social contract was then considered a work In progress and included means of communicating.  
-
-If the group members or if the supervisor deems changes necessary we will expand the contract. So far no changes have been put forward but it is something the group should bring up in the next meeting with the supervisor.  
-
-the time you have spent on the course and how it relates to what you delivered (so keep track of your hours so you can describe the current situation) 
-
-We spent some time and things were done. 
-
-Design decisions and product structure 
-
-how your design decisions (e.g., choice of APIs, architecture patterns, behaviour) support customer value 
-
-Same as last week essentially. The frontend team have started to work with a module called “styled-components”. “styled-components” is more-or-less an abstraction over CSS which helps keep code DRY. Furthermore, it simplifies reusing existing styles in different components. 
-
-which technical documentation you use and why (e.g. use cases, interaction diagrams, class diagrams, domain models or component diagrams, text documents) 
-
-About the same as last week. Except Jacob has filled in a spreadsheet over the possible API endpoints which we intend to use until the API is fully REST. This week we plan to incorporate these endpoints in a global configuration on the frontend. The spreadsheet along with the configuration will eventually save us time since we no longer will have to explicitly communicate endpoints and their expected inputs/outputs. 
-
-how you use and update your documentation throughout the sprints 
-
-About the same as last week, we use our documentation to make sure communication between frontend/backend is done correctly and we have updated our documentation to contain an extra excel document to keep track of functions, urls, error codes and a few other data points. 
-
-how you ensure code quality and enforce coding standards  
-
-See last week, we ensure code quality by doing test for our work before we push it to  the master and use eslint as well.  
-
-Application of Scrum 
-
-the roles you have used within the team and their impact on your work 
-
-See last week, we have added a new role PR responsible, which assigned to two members, the main task is to review the code, ensure that the code meets the standard requirement, and discuss the potential modification, then merge it with the main part of the project (master). 
-
-To have such a role like PR is very important for the team and it improves our work by reducing the bugs, and don’t block the other member to stuck with errors made by other members, as summary it speeds up the code review and considered as the last defend line before approving the code  
-
-the agile practices you have used and their impact on your work 
-
-Test driven development: it’s hard to see the value of this now, but hopefully it will prove to be valuable later when more code is added. 
-
-the sprint review and how it relates to your scope and customer value (Did you have a PO, if yes, who?, if no, how did you carry out the review? Did the review result in a re-prioritisation of user stories? How did the reviews relate to your DoD? Did the feedback change your way of working?) 
-
-We didn’t have a product owner. We decided to continue working on the same user stories and just add tasks to those because we felt we worked more horizontally than vertically, relating to the cake-metafor. 
-
-best practices for learning and using new tools and technologies (IDEs, version control, scrum boards etc.; do not only describe which tools you used but focus on how you developed the expertise to use them) 
-
-We focused a lot on getting continuous integration and deployment to work this week. CI now checks code formatting and runs all tests each time a pull request is made. 
-
-relation to literature and guest lectures (how do your reflections relate to what others have to say?) 
-
-We didn’t have any lectures this week, but read up a bit on the agile practices to see if we’re doing right. 
