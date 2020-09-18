@@ -14,7 +14,7 @@
 
 ## What is my contribution towards the team’s deliveries? 
 - I did the navigation part quickly in the beginning of the week so everyone could navigate to their respective parts. 
-- I will focus on the implementation of the notification system.
+- I will focus on the implementation of the notification system next week and review PRs.
 
 # Week 2
 
