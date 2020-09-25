@@ -48,8 +48,7 @@ How can I help someone else, or the entire team, to learn something new?
 I helped Bashar with post request and how we can use fetch function in order to do that, he helped me with CSS since he has a good knowledge with it. 
 
 What is my contribution towards the team’s use of Scrum? 
-
- 
+I've contributed by adding tasks as the previous week.
 
 What is my contribution towards the team’s deliveries?     
 
