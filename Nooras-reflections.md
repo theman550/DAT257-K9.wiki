@@ -33,3 +33,6 @@ We are five persons who work in the frontend , Johan , Andreas, Bashar, Karam an
 What is my contribution towards the team’s use of Scrum?
 
 I have contributed to discuss user stories and tasks,. This week we decided to focus on fixing the user stories with the highest priority and just add tasks to those because we felt we worked more horizontally than vertically, relating to the cake-metafor.
+
+What is my contribution towards the team’s deliveries?  
+I've contributed by attending all the meetings and I did my task so we can precced forward in our project.
