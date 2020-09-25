@@ -31,7 +31,7 @@ In this week I tired to finish my first task which about created user account fo
 
 How can I help someone else, or the entire team, to learn something new?  
 
-We are five persons who work in the frontend , Johan , Andreas, Bashar, Karam. Johan & Andreas have a good experience and they worked in this before. Bashar , Karam and me help each other since we have a similar level. We are good team , we help each other when anybody need help. 
+We are five persons who work in the frontend , Johan , Andreas, Bashar, Karam and me. Johan & Andreas have a good experience and they worked in this before. Bashar , Karam and me help each other since we have a similar level. We are good team , we help each other when anybody need help. 
 
 What is my contribution towards the team’s use of Scrum?   
 
