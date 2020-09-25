@@ -59,13 +59,17 @@ Next week, I plan on taking on less work.
 
 **25/9**
 * what do I want to learn or understand better?
+
 This week I've struggled with Git a bunch. What I would like to learn more about is Git's optimal workflow. For example, this week and the week before I had a feature branch that got out of hand. To solve this, I split it into four different more managable branches. By splitting into further branches I also made the life easier for the pull request reviewer. However, I realized that one of the branches was dependent on a commit from another branch. What I wonder is if I should add the commit I'm dependent on within the main branch. But what happens if two pull requests feature the same commit? These are the types of workflow questions I've pondered over recently.
 
 * how can I help someone else, or the entire team, to learn something new?
+
 The last few weeks I've felt that I wanted to help out more in the group. Practically I'm going to try to involve myself more with pull requests reviews. Even if Johan, our second pull request reviewer, already has reviewed it. I might find something worthy to comment on, or praise.
 
 * what is my contribution towards the team’s use of Scrum?
+
 Like the previous weeks I'm always involved dealing with the scrum board. I've also on occasion steered sprint meetings into interesting directions, i.e asking the team questions which have helped us reconsider certain user stories and tasks.
 
 * what is my contribution towards the team’s deliveries?
+
 This week I've worked mostly with solving my own pull requests from the week before. The last couple of days I have written a bit of code on a configuration for frontend, basically it allows you to change API endpoint depending on the environment; development, testing, or production.
