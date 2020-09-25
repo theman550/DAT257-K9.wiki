@@ -36,3 +36,21 @@ I have contributed to discuss user stories and tasks,. This week we decided to f
 
 What is my contribution towards the team’s deliveries?  
 I've contributed by attending all the meetings and I did my task so we can proceed forward in our project.In this week I tired to finish my first task which about created user account for user interface, but I had many problem with eslint & test so I will fix all problems and errors during this weekend before I will take a new task. I learned how can I write the test for my components as well as how the eslint works and began to understand react much better now and learned how convert class based React component to Hook based functional component.
+
+Week 4 
+
+What do I want to learn or understand better? 
+
+I want to learn about Responsive web design which makes web pages render well on a variety of devices and window or screen sizes, since my next task will be about how I will do responsive design for components.  
+
+How can I help someone else, or the entire team, to learn something new? 
+
+I helped Bashar with post request and how we can use fetch function in order to do that, he helped me with CSS since he has a good knowledge with it. 
+
+What is my contribution towards the team’s use of Scrum? 
+
+ 
+
+What is my contribution towards the team’s deliveries?     
+
+In this week I have worked with sending a simple POST request with a JSON body from React to a backend API using fetch, and store data in the database. Furthermore, learned how to do a new branch before every time I must push my task. 
