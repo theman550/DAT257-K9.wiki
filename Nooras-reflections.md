@@ -53,4 +53,4 @@ I've contributed by adding tasks as the previous week.
 
 What is my contribution towards the team’s deliveries?     
 
-In this week I have worked with sending a simple POST request with a JSON body from React to a backend API using fetch, and store data in the database. Furthermore, learned how  to Push a new local branch to a remote Git repository and track it too
+In this week I have worked with sending a simple POST request with a JSON body from React to a backend API using fetch, and store data in the database. Furthermore, learned how  to Push a new local branch to a remote Git repository and track it too.
