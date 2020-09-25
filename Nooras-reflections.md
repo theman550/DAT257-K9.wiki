@@ -6,7 +6,7 @@ Week 2
 
 What do I want to learn or understand better?
 
-I want to learn about react since its the first time I will work with react I don't have any idea about it so I watched many tutorial about it to understand it before we add user stories and before I take my first task. As well as learned how to use GitHub because I didn't have any idea about how I use it.
+I want to learn about react since its the first time I will work with react I don't have any idea about it so I watched many tutorial about it to understand it before we add user stories and before I take my first task.
 
 How can I help someone else, or the entire team, to learn something new?
 
@@ -24,7 +24,7 @@ week 3:
 
 What do I want to learn or understand better?
 
-In this week I tired to finish my first task which about created user account for user interface, but I had many problem with eslint & test so I will fix all problems and errors during this weekend before I will take a new task. I learned how can I write the test for my components as well as how the eslint works and began to understand react much better now and learned how convert class based React component to Hook based functional component.
+I would like to learn more about React's test and eslint and how to write efficient test for my work. I want to learn  and understand many things about how I can use github since I don't have any experience about using it before it.  
 
 How can I help someone else, or the entire team, to learn something new?
 
