@@ -35,4 +35,4 @@ What is my contribution towards the team’s use of Scrum?
 I have contributed to discuss user stories and tasks,. This week we decided to focus on fixing the user stories with the highest priority and just add tasks to those because we felt we worked more horizontally than vertically, relating to the cake-metafor.
 
 What is my contribution towards the team’s deliveries?  
-I've contributed by attending all the meetings and I did my task so we can proceed forward in our project.
+I've contributed by attending all the meetings and I did my task so we can proceed forward in our project.In this week I tired to finish my first task which about created user account for user interface, but I had many problem with eslint & test so I will fix all problems and errors during this weekend before I will take a new task. I learned how can I write the test for my components as well as how the eslint works and began to understand react much better now and learned how convert class based React component to Hook based functional component.
