@@ -1,3 +1,21 @@
+# Week 4
+
+## What do I want to learn or understand better? 
+- This week i have focused on both doing the notification and search components, and reviewed a lot of pull requests. Learned a lot about styled components and modals.
+- Next week i will continue to learn about site structure and the navigation.
+
+## How can I help someone else, or the entire team, to learn something new? 
+- I have done a lot of pull request reviews, trying to be constructive. I have also helped some people on Teams.
+- I will continue to do this next week.
+
+## What is my contribution towards the team’s use of Scrum? 
+- I've tried to set a good example on using test driven development and using pull requests.
+- I will continue to do this.
+
+## What is my contribution towards the team’s deliveries? 
+- I think i did a pretty big part setting up the basic Trips structure. It should be smooth sailing on that part from now on. I've also taken the largest responsibility for reviewing the pull requests.
+- I will try to finish the search component and navigation next week.
+
 # Week 3
 
 ## What do I want to learn or understand better? 
