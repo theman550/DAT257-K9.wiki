@@ -17,7 +17,7 @@ I've contributed in the meetings, making the reflection, making the datamodel fo
 
 Vecka 3:
 What do I want to learn or understand better? 
-I got nothing specific for next week right, but I got something for later weeks. This week I worked a bit with login and validating. I need to learn more about how to keep a user logged in, how to keep it "safe", possible using tokens and secrets key. But I need to spend some time looking into this before I continue with this. Although we have decided to stop work with this part next week, therefore this is something that will be done at a later poin. But this is something i'd want to learn/understand at a later point.
+I got nothing specific for next week right, but I got something for later weeks. This week I worked a bit with login and validating. I need to learn more about how to keep a user logged in, how to keep it "safe", possible using tokens and secrets key. But I need to spend some time looking into this before I continue with this. Although we have decided to stop work with this part next week, therefore this is something that will be done at a later poin. But this is something i'd want to learn/understand at a later point. I'd also need to understand REST API better so that I can implement it.
 
 How can I help someone else, or the entire team, to learn something new? 
 Me and Jacob is working with php/sql and we're at a similiar level. But everyone knows different things and we have meetings and talk alot and discuss alot and then in theese meetings I can help him learn something that i've learned and the other way around at this point.
@@ -27,3 +27,17 @@ I've contributed by addings tasks and discussing/reflecting about what tasks sho
 
 What is my contribution towards the team’s deliveries? 
 I've contributed by attending all the meetings and discussing with our TA. I've been working on the database structure for Resa and Users table in our database. I've discussed alot about the strcuture we should use for backend with Jacob and we have had a few meetings to discuss further and talked in chats aswell. I have reviewed code and discussed/proposed changes and additions in general. I've done php code to handle adding Users to database, valiadating email and passwords. I've worked with adding a trip to database aswell and also reviewed all code that Jacob have uploaded to github.
+
+Vecka 4:
+What do I want to learn or understand better? 
+As i mentioned previous week I felt like I had a gap in knowledge about how to keep a user logged in properly, and that is something I want to learn and understand better this week. I also want to understand how the directories between different webpages can be written more dynamically rather than statically typing a path. 
+
+How can I help someone else, or the entire team, to learn something new? 
+I can help someone learn something new by telling what I have done and why and how the API we're building works and how frontend can use it. I can help by doing code review and discuss things that i'm concerned about, or think can be done in a better way or if there's an issue that someone else hasn't thought of. I've done code reviews before, but I will continue to do them and help. 
+
+What is my contribution towards the team’s use of Scrum? 
+I've helped with creating stories, discussing issues with the old sprint and coming up with new propositions for how we can improve. I also realised/pointed out that a user story sometimes can be worked on by different teams at different times without being a horizontal cake piece. Meaning that if a user story needs work on server side and client side to be finished it doesn't mean that for example the server-side part can be worked on during one sprint and client side in the next sprint. Meaning that even though the user story is bigger, it might make sense to work on parts of that user story before/after differnt "teams", by teams I mean frontend/backend in our case.
+
+What is my contribution towards the team’s deliveries? 
+I've been doing alot of work on implementing our rest API, this has helped reach our deliveries about creating trips, adding trips etc in our web application. I've also contributed by adding alot of functions that's use internally to achive this. But I have put a lot of time into making our application use REST api properly which is one of our long time goals that we should be using when we're done with the project.
+
