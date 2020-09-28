@@ -1,5 +1,5 @@
 # Team reflections
-##Week 4: 
+## Week 4: 
 
 Bli mer effektiv att hantera pull requests. Vi ska snabbt iterativt lösa test/lint problem vilket i följd låter oss att merga tidigare. Genom att merga tidigare minskar vi väntetiden för andra gruppmedlemmar vars kod är beroende av framtida merges. Det låter även repo-ansvariga ge feedback på implementation gentemot kod misstag, exempelvis fel indentation osv. 
 
