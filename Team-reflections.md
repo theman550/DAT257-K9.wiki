@@ -1,4 +1,31 @@
 # Team reflections
+##Week 4: 
+
+Bli mer effektiv att hantera pull requests. Vi ska snabbt iterativt lösa test/lint problem vilket i följd låter oss att merga tidigare. Genom att merga tidigare minskar vi väntetiden för andra gruppmedlemmar vars kod är beroende av framtida merges. Det låter även repo-ansvariga ge feedback på implementation gentemot kod misstag, exempelvis fel indentation osv. 
+
+Tillåtet att ha user stories som inte skapar värde för produkt ägaren vid behov. 
+
+Vi behöver kunna demonstrera framsteg efter varje sprint för att ha ett underlag inför nästa sprint. Många saker är “färdiga” men vi har inget sätt att se det. 
+
+Vi tycker fortfarande att det är svårt att få till en bra balans på user stories. Antingen blir de för stora eller för små. Det känns som att det är något man lär sig av erfarenhet. Det är också av samma anledning svårt att veta vad som ska vara tasks. Några i teamet tycker också att våra stories har varit för otydliga. 
+
+Vi har också märkt att det är svårt att få in hela tårtbiten I varje user story, vissa stories som t.ex. navbar är endast på frontend. 
+
+Vi har märkt att våran KPI test-coverage ger dålig effekt för backend och är väldigt svår att avgöra/oanvändbar. 
+
+Vi insåg att fylla I alla frågor från mallen vid team reflection inte gav oss något värde och övergick till detta formatet istället. 
+
+Vi har märkt att user stories kan ses över längre intervall som en vertikal tårtbit även om den under en sprint blir horizontell för att frontend/backend tar olika lång tid för utveckling. 
+
+Frågor till handledarmötet: 
+
+Har han läst denna reflektion? 
+
+Hur hanterar man ofärdiga user stories? 
+
+Lägger man till tasks till gamla user stories? 
+
+
 ## Week 3
 
 ### Customer Value and Scope 
