@@ -54,3 +54,22 @@ I've contributed by adding tasks as the previous week.
 What is my contribution towards the team’s deliveries?     
 
 In this week I have worked with sending a simple POST request with a JSON body from React to a backend API using fetch, and store data in the database. Furthermore, learned how  to push a new local branch to a remote Git repository and track it too.
+
+Week 5: 
+
+What do I want to learn or understand better? 
+
+In every week I learn a new thing in react, it is a nice thing since I don’t have any experience before and this project is the first one for me, because I didn’t do any project before it. In the next week I will learn about how I can create a page so the user can get some information about the app for example add a logo to our app. 
+
+How can I help someone else, or the entire team, to learn something new? 
+
+I can help other when they need a help, but I helped one member who works in the frontend and gave advice about how he could change the design such as color and style so his work will match with ours worked so we all must have the same design in our app. 
+
+What is my contribution towards the team’s use of Scrum? 
+
+This week I acted as the scrum master and have run this meeting, I always deal with scram board by adding tasks and I discussed with my team about the priority of tasks which must do it for the next sprint. 
+
+What is my contribution towards the team’s deliveries?    
+
+During this week I worked on Responsive which made layout automatically adapt to any device screen size, whether it is a desktop, a laptop, a tablet, or a mobile phone. I fixed the margin and padding and changed the colors according to the design mockup, so we all should have the same design instead of everyone has a different design from other. In the end our app will feel more like an app rather than several pages glued together. 
+Moreover, I changed some components which I designed in the beginning with UI components that already exist, so it be easy to handle with it. 
