@@ -1,4 +1,20 @@
 # Team reflections
+## Week 5:
+Ha tydliga acceptans kriterier istället för flytande/svagt definerade kriterier. 
+
+Våra stories var tydligare den här veckan. Acceptanskriterierna gjorde så att slutmålet var mer konkret och titlarna var mer tydliga med vilken funktionalitet det skulle bidra med till produkten. Great success! 
+
+Vi lyckades demonstrera de flesta av våra framsteg vilket var givande för gruppen. Det var mycket lättare under sprintmötet att komma fram till snabba beslut när vi hade demo och samtidigt definiera nya user stories utifrån det. Vi såg mycket lättare brister i appen när något inte följde designmönstret och/eller funktionalitet etc. 
+
+I början hade vi fler epics, vilket hjälpte oss att få en bättre överblick på framtiden för appen. När vi sedan bantade ner detta för att få till det i stories istället känner vi att den överblicken försvann. En anonym gruppmedlem hade helt glömt att vi skulle ha ett bokningssystem till exempel, och det är ju synd när sånt händer. Vi känner att epic-nivån är väldigt ogivande i nuvarande tillstånd. 
+
+Frågor till handledaren: 
+
+* Feedback på user stories 
+* Fungerar våran backlog? 
+* Är det meningen att man ska skapa en stor andel av alla user stories i början av ett projekt? 
+* Våra epics är mycket ogivande som de ser ut nu. Vad skulle vi ha gjort?
+
 ## Week 4: 
 
 Bli mer effektiv att hantera pull requests. Vi ska snabbt iterativt lösa test/lint problem vilket i följd låter oss att merga tidigare. Genom att merga tidigare minskar vi väntetiden för andra gruppmedlemmar vars kod är beroende av framtida merges. Det låter även repo-ansvariga ge feedback på implementation gentemot kod misstag, exempelvis fel indentation osv. 
