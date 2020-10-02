@@ -1,3 +1,10 @@
+# Week 5
+This week i have focused on redoing the navbar according to the mockups and the new endpoints. Now we have the endpoints /trips and /account, where trips is the main page where you see all the trips. You can also search and add from there. I also implemented the search modal with all its functionality. I have also reviewed others PRs once a day, giving feedback on their code.
+
+I have learned a lot about reviewing PRs and feel comfortable doing it now. I also start to get a feel for writing tests and see the value of it. I see them as the acceptance criterias. I finished reading my agile book this week, "Clean Agile", which was really good and straight to the point.
+
+I also took some responsibility writing the user stories along with the others this week, and think that they turned out pretty good. I still haven't grasped what scope they should have. I want to think of them as a to-do list, but get confused that they need to add value to the customer while still incorporating all the layers of the app. Many user stories relate only to frontend, where the customer gets the most value because they can see it. For example the navbar is only frontend and gives the customer value. Also a landing page is only frontend and adds much value to the customer in my opinion.
+
 # Week 4
 
 ## What do I want to learn or understand better? 
