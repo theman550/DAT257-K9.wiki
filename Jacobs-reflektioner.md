@@ -69,3 +69,29 @@ o	Overall input to stories and tasks.
 o	I fixed some new CORS-errors that appeared when we started working with POST-requests.
 o       I also troubleshooted and finalized the /trips/ API endpoint. Besides error-codes, I think it is as done as it can be right now. 
 o       We needed to clean up old code and files from the repo - so I did that. 
+
+## Week 5:
+•	**What do I want to learn or understand better?**
+
+**Retrospective:**
+I managed to create a working system for returning messages corresponding to faulty input. I used a library called Beberlei/Assert which made it easy.
+ 
+I also had to set up HTTPS on the server for the netlify-integration to work. The linux distribution that is used by AWS (which hosts the server) doesn’t supply or offer a version of the “a2ensite”-program which basically all other distributions include, which made things more complicated to get working. I did however get it up and running in the end. This kind of knowledge, which is very specific to a certain system, does not feel very rewarding to learn.
+
+**Prospective:**
+
+Next week we will work on integrating the booking system. I expect this to require some more advanced knowledge about how to set up databases, with relational entries and such. I have done this previously, but only in proprietary systems and not working directly with a database. 
+
+•	**how can I help someone else, or the entire team, to learn something new?**
+
+We are working very separately from each other and I feel like this is having a negative outcome on learning for the group. Me, personally, I still feel like I learn while I work – but with the experience level being so uneven in the group, the low tempo we have as a whole with developing is still hindering our learning. Maybe if we divided the deliverables to more than one person, which we generally do as it is now, we could progress faster.
+ 
+A few members of the group are also having severe problems using git, I have suggested using the Github desktop application, but it did not seem to help. Another member suggested doing smaller changes between commits, that did not seem to work either. We are losing tons of progress because of this but I'm not sure how to help.
+
+•	**What is my contributions towards the teams use of Scrum?**
+
+I believe we have arrived at a level where the stories are making a lot more sense. They are more concise, and the acceptance criteria are proving important for us to know what to do. Last week I suggested that we make it a priority to be able to demonstrate all development at the end of each sprint, which we did, and which was appreciated by the group. It made us feel more like a group and less like individuals. For next week I have suggested that we get some clarification from the TA as to what we are doing wrong with the use of Epics, since they are essentially superfluous to us now. 
+
+•	**What is my contribution towards the teams deliverables?**
+
+Answered this in the retrospective of question 1. 
