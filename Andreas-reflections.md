@@ -73,3 +73,21 @@ Like the previous weeks I'm always involved dealing with the scrum board. I've a
 * what is my contribution towards the team’s deliveries?
 
 This week I've worked mostly with solving my own pull requests from the week before. The last couple of days I have written a bit of code on a configuration for frontend, basically it allows you to change API endpoint depending on the environment; development, testing, or production.
+
+**2/10**
+* what do I want to learn or understand better?
+Nothing that stands out much this past week. Although, I've learned a bit about how React handles error as part of my "Global error handler" user story. As a result, I came to the bottom of many of my thoughts.
+
+* how can I help someone else, or the entire team, to learn something new?
+I think I have performed a whole lot better this week than those previous. I took it on myself to review more pull requests, and in more detail. Some might feel like they're under scrutinity, but I genuinly go into that level of detail to help others to learn. We've also, as a group during meetings, answered questions.
+
+* what is my contribution towards the team’s use of Scrum?
+Similar to the weeks before.
+
+* what is my contribution towards the team’s deliveries?
+I finished my configuration feature, wrote documentation for it with instructions for the rest of the frontend team.
+
+I worked with moving theme into its own module which makes testing easier, previously you'd have to re-define a new theme in every test, but now you can import the base theme. Added frontend styling principles and recommendation in our README. I recognized that maintaining all that frontend design principles and whatnot became tedious for not only me, but the entire group, especially those new to HTML/CSS and React.
+
+Ended the sprint with attempts to implement the global error handler but failed. I failed because React doesn't have an appropriate counterpart to a global error handler often available in other frameworks. From this failure, I learned a whole lot about React. I extended the user story another week and rewrote it to focus on so called "error boundaries". The idea for the new error handler is to catch errors in critical sections of the app, if one of these errors are caught, display a message indicating that something went wrong. An alternative to pretending everything rendered accordingly and potentially let the user perform an action which the user did not intend to originally.
+
