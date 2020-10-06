@@ -8,7 +8,7 @@ I successfully compiled the Hello world assignment.
 I have attended the spring meeting, in addition to the daily standup, I got my first task which it is kind of a new thing for me, I have helped in writing the team reflection, and got some knowledge how Clubhouse works, and how to divide the user stories into tasks. 
 I am looking forward to my new role next week as scrum master 😊 
 
-** Week 3:**
+**Week 3:**
 * I have compiled the task was given to me successfully, where i have to build Login page UI and it is one of  the main pages in our app, but still a room to improve it, anyway the basic idea is working, and i think it looks excellent for somebody who has start with all this new programing languages, libraries just two weeks ago.
 I have run the last meeting as scrum master, there i sum up the main points that will be discussed under the meeting, i will continue to improve my task and maybe start with a new task during the next week.
 I will probably need som helps and feedback regarding test files and other obstacles that may appears during the improvement process.
