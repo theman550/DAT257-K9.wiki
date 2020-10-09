@@ -1,4 +1,38 @@
 # Team reflections
+## Week 7
+
+Oklart hur vi ska räkna ut test coverage kpin, vad är 100%, borde definerats från början på något sätt eller använt en annan kpi. 
+
+Vi väljer att definiera tester av backend till att vi kan använda funktionerna som de är  
+
+Vi har haft individuellt ansvar på att skapa tasks utifrån acceptance-kriterierna, vi känner inte att det har funkat optimalt.  
+
+Alice har blivit mer givande efter att medlemmarna började skriva mer utförligt. Man får bättre överblick över vad som händer, och ser att något händer. 
+
+Nästa vecka ska vi ha ett “riktigt” standup-möte för att se skillnaden mot textbaserat.  
+
+Vi väljer att inte skriva ner buggar/annat som behöver lösas i Clubhouse utan som ett Issue i github. Då får alla notiser om det är något som är trasigt och vi kan hålla oss till endast nya features i Clubhouse. 
+
+## Week 6 
+
+Skriv i rapporten om varför vi inte har testat mer i backend(testa grundfunktionalitet kändes onödig/time consuming utan värde). 
+
+Tänka på att vara tydlig i acceptans kriterierna. 
+
+Definiton of done ska kunna appliceras för alla user stories under alla EPICS för hela projektet. 
+
+Under demo märkte vi att mockupen inte följdes och det kunde fixas. 
+
+Skriva om user-story kpi, där vi estimerar tasks också så att vi kan använda burndownchart etc. 
+
+Reflektera över varför våra epics inte fungerar så bra. 
+
+Skulle skrivit alla user stories direkt i början av projektet.  
+
+Tårtmodellen ger oss en hel osäkerheter och vi är tveksamma till att detta är en bra modell. 
+
+Test för api/resurserna/  
+
 ## Week 5:
 Ha tydliga acceptans kriterier istället för flytande/svagt definerade kriterier. 
 
