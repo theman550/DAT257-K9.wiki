@@ -1,4 +1,4 @@
-api/users/
+# api/users/
 
 GET-parametrar som finns att sätta för att filtrera, alla kombinationer kan sättas och kräver då att : 
 Returnerar användarinformation 
@@ -14,7 +14,7 @@ firstname (string)
 lastname (string)
 password (string) (Hashas innan lagring i databas)
 
-api/trips/
+# api/trips/
 
 Get-parametrar som finns att sätta för att filtrera, alla kombinationer kan sättas och kräver då att : 
 Returnerar ett json svar med resultaten som uppfyllde filtrena, obs inga filter satta = alla resor
@@ -37,7 +37,7 @@ seatsAvailable (int)
 description (sträng)
 userID (user-xxxx..xx) <-- Kommer vara på denna formen, men vi skapar den i backend så mer än det behöver ni inte veta.
 
-api/login/
+# api/login/
 Får statuskoder tillbaka enbart, ingen json.
 GET
 Loggar ut användaren
