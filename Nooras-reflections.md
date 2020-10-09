@@ -67,7 +67,7 @@ I can help other when they need a help, but I helped one member who works in the
 
 What is my contribution towards the team’s use of Scrum? 
 
-This week I acted as the scrum master and have run this meeting, I always deal with scram board by adding tasks and I discussed with my team about the priority of tasks which must do it for the next sprint. 
+This week I acted as the scrum master and have run this meeting, I always deal with scrum board by adding tasks and I discussed with my team about the priority of tasks which must do it for the next sprint. 
 
 What is my contribution towards the team’s deliveries?    
 
