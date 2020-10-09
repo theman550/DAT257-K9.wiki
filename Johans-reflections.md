@@ -1,3 +1,8 @@
+# Week 6
+This week I've done the pagination for trips and part of the booking system. I decided to do the pagination from scratch as I've never done it before which was a good lesson. I also looked at a lot of pull requests, trying to give good feedback. 
+
+I feel that we should have used and iterated mockups more. A lot of the user stories is just getting everything to get a consistent look which could be fixed by having clear mockups to follow. We also don't have the same vision for writing acceptance criterias for the user stories. I want them to be very precise so there is no question about what is to be done functionality wise, while others want them to be very general and up for the implementers to decide. I feel that this just creates unnecessary work after when we demo and something isn't as we thought it would be. Everyone doesn't have the same picture of a standard feature.
+
 # Week 5
 This week i have focused on redoing the navbar according to the mockups and the new endpoints. Now we have the endpoints /trips and /account, where trips is the main page where you see all the trips. You can also search and add from there. I also implemented the search modal with all its functionality. I have also reviewed others PRs once a day, giving feedback on their code.
 
