@@ -75,4 +75,5 @@ During this week I worked on Responsive which made layout automatically adapt to
 Moreover, I changed some components which I designed in the beginning with UI components that already exist, so it be easy to handle with it. 
 
 week 6:
+
 During this week, I was very busy with my exams, but I did also my task, which was rather easy to do it was about doing a welcome page for our app. I created it and put some information about our app  as well as I put logo so the user can get a good concept . But I got some feedback to change some stuffs and put more text so it will be much better and give a better notion about our app , which I try to do it during this weekend to be done before the Monday in order to take a another task for the next week . I couldn’t be attending on the Friday's meeting since I have an exam at the same day, so I could not contribute deal with scrum board like pervious weeks. but I will be more active next week. I've learned a about how React handles the error and how I should write text for my components. 
