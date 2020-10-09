@@ -95,3 +95,21 @@ I worked with moving theme into its own module which makes testing easier, previ
 
 Ended the sprint with attempts to implement the global error handler but failed. I failed because React doesn't have an appropriate counterpart to a global error handler often available in other frameworks. From this failure, I learned a whole lot about React. I extended the user story another week and rewrote it to focus on so called "error boundaries". The idea for the new error handler is to catch errors in critical sections of the app, if one of these errors are caught, display a message indicating that something went wrong. An alternative to pretending everything rendered accordingly and potentially let the user perform an action which the user did not intend to originally.
 
+**9/10**
+* what do I want to learn or understand better?
+
+A bit more about React's best practices. This week I encountered the task of modifying the existing trip card component to display a "cancel booking" button instead of a "book seats" button. However, I still wanted "book seats" to be default, therefore I'm currently researching the best practice on how to override such functionality.
+
+* how can I help someone else, or the entire team, to learn something new?
+
+I try my best at giving feedbacks in our team's pull requests. I've been also having 1-to-1 code reviews and such with other team members.
+
+* what is my contribution towards the team’s use of Scrum?
+
+Same as the weeks before.
+
+* what is my contribution towards the team’s deliveries?
+
+This week I started with doing some smaller user stories, such as an inactive version of the primary button etc. I then progressed on with the main user story for me this week; an account screen displaying the user's planned- and previous trips. I failed to get it done this sprint because I didn't expect the user story to require that amount of work. I also had a limited amount of time to spend on this course due to other deadlines in other courses.
+
+I design, write, and test the account component. Just the design part alone took a long time to come up with a satisfactory result. If I would place less focus on design and more on the rest maybe I would be done with it this sprint. On the other hand, I wouldn't be satisfied turning in a badly designed component even if fully functional.
