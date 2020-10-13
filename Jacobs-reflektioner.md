@@ -95,3 +95,31 @@ I believe we have arrived at a level where the stories are making a lot more sen
 •	**What is my contribution towards the teams deliverables?**
 
 Answered this in the retrospective of question 1. 
+
+
+
+
+## Week 6:
+•	**What do I want to learn or understand better?**
+
+**Retrospective:**
+
+Developing the booking system went fine. I made it a priority to keep my code decentralized from the main api.php-file since co-working with that has caused some unneccesary work with merging file. I chose to work very pragmatically since we are nearing the deadline for the project - instead of doing an advanced database setup with relations and such I simply copied the auxillary data that was required upon creation of new database entries. This is not the best method and introduces some technical debt since having copies of data could mean that some instances are updated and some are not, but in the scope of this project and in the context in which it was done I feel like it was a worthwhile sacrifice. I have tested it extensively with an html-file I developed myself and there were never any issues.
+
+Doing this gave me time to work on some issues with HTTPS/SSL that were introduced when we started using the Netlify-website. It does not support working over HTTP, which we were intending to use, and hence I had to work together with Emil to get the server configured to ba able to respond to such requests. This, unfortunately, turned out to be a tricky thing to solve and I will have to continue work on this next week.
+
+**Prospective:**
+
+Next week we are making it a priority to get HTTPS up and running, and if I have time when I am done with that I will solve improve the implementation of the booking-system to avoid the duplication of data.
+
+•	**how can I help someone else, or the entire team, to learn something new?**
+
+I have tried to be more active in having calls with people and to encourage teamworking.
+
+•	**What is my contributions towards the teams use of Scrum?**
+
+We are overall happy with the stories now. I suggested that we should have a "live" standup-meeting next week to see the difference between those and Alice. It also fits well now because there are overall more dependensies between us right now.
+
+•	**What is my contribution towards the teams deliverables?**
+
+As previously, answered in retrospective.
