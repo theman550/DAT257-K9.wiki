@@ -47,3 +47,18 @@ POST-paramtetrar som ska vara satta
 loggar in användare med email och password
 email(string)
 password(string)
+
+
+# api/book/
+* I POST (skapa bokning) ska följande vara satt: 
+tripID
+seats
+
+Fungerar det returneras 200 samt bookingID, fungerar det inte pga felformatterad data returneras 400, fungerar det inte pga för få platser returneras 400 samt meddelandet "Not enough seats available"
+
+* I GET (hämta alla bokningar för en användare) behövs ingen data.
+
+* I GET sätts bookingID. Vill ni ha alla bookings för en användare, sätt "getAllBookings" till true. 
+
+* I DELETE (radera en bokning) anges endast bookingID
+Kan göras genom att man anger bookingID i URLen, typ http://spilg.xyz/api/book/?bookingID=yada **ELLER** genom att skicka med det som data. Returnerar 200.
