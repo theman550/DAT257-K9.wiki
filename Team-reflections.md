@@ -1,4 +1,56 @@
 # Team reflections
+## Week 8
+
+Skulle testat bättre, inte bara testa lokalt utan mer globalt i ett demosammanhang.  
+
+ 
+
+I sluttampen nu kändes det som att vi frångick agile. Mycket fokus var på att få backend och frontend att kommunicera.  
+
+ 
+
+Identifierade de fel som är kvar på båda frontend och backend som behövs att fixas  
+ 
+Skulle behövt integrationstester på backend, helst CI tester genom GitHub. På så sätt skulle buggar som påverkat grundfunktionalitet fångas redan vid PR. CI tester inklusive unit tester fungerade väl på frontend. 
+
+ 
+
+Det vore bra att kommunicera premisser som olika saker man tänker göra kommer att kräva, t.ex session kräver cookies. Fetch kräver https osv. På så sätt hade vi upptäckt problem med session cookies tidigare och gått över till annat autentiseringsflöde istället för att hitta på vårt egna. 
+
+ 
+
+Haft två servrar, en för utveckling och en stabil version för att testa enklare.  
+
+ 
+
+Är postman värt som testverktyg(funkar alltid, väldigt förlåtande) 
+
+ 
+
+Skulle varit tydliga tidigt om att https skulle krävas om man tänkte använda det.  
+
+ 
+
+Problem på grund av att vi inte hade någon erfarenhet av rest api så tester var inte uppenbart direkt. Exempelvis, id-specifika routes om returnerar en rad jämfört array. Mer konsekventa namn i REST standard för kolumner samt resurs namn. Exempelvis, primary key i varje tabell alltid ska ha namnet id. Include/expand funktionalitet för att undvika flera förfrågningar. 
+ 
+Borde haft mocks från start på frontend. Användbart då backend ligger nere. 
+
+ 
+
+Skulle haft något bättre sätt att kommunicera, många problem som tagit onödigt lång tid att fixa som skulle kunnat lösas lättare. Vi har bara jobbat på distans och det hade behövts komplementerats med något extra verktyg för bättre kommunikation.  
+
+ 
+
+Bättre på att uppdatera våran api dokumentation i backend.  
+
+ 
+
+Bättre på att använda github issues.  
+
+ 
+
+Vi borde gjort iterativa mockups. Mycket tid har gått åt till att fixa till designen eftersom alla har haft olika idéer om hur det ska se ut. Det hade varit bättre att gå igenom mockups tillsammans under sprintmötena och klubba en design. 
+
 ## Week 7
 
 Oklart hur vi ska räkna ut test coverage kpin, vad är 100%, borde definerats från början på något sätt eller använt en annan kpi. 
