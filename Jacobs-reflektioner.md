@@ -123,3 +123,30 @@ We are overall happy with the stories now. I suggested that we should have a "li
 •	**What is my contribution towards the teams deliverables?**
 
 As previously, answered in retrospective.
+
+## Week 7:
+•	**What do I want to learn or understand better?**
+
+**Retrospective:**
+
+This week was initially spent on trying to fix HTTPS/SSL, however we quickly decided that we were too close to deadline to keep pushing for it since we saw no solution in sight. We will fall back on running the frontend-server locally while demonstrating. Most of the time was spent on fixing bugs that appeared when the last parts of the app were integrated. I feel like we worked well this last week, the communication improved. I think this might be simply because we feel more as a group, something which would have happened much faster sans Corona and con IRL-meetings. Teambuilding is something companies spend a lot of money on and I understand why.
+
+Lots of time and effort was lost on HTTPS/SSL. It feels like too simple of an analysis to say that we did this wrong. We did perform full-stack test with HTTPS enabled and it worked perfectly fine, and I don't believe trying out every single feature of a cake-layer before even deciding what the pieces will be is not the correct way to work either (it failed when we tried to send cookies over HTTPS, while other data worked fine). In my mind, this is something that gets improved with experience in programming - the bulk of us are still inexperienced with most of the tools we are using, and seeing into the future to foresee this kind of problem should be extremely difficult for anyone.
+
+We did manage to finalize the app in order to demo it without any last-minute rush, by sacrificing the public server. I find that this was a reasonable solution.
+
+**Prospective:**
+
+Next week is all about the presentation, the app is as functional as it will be on D-day (demo-day). 
+
+•	**how can I help someone else, or the entire team, to learn something new?**
+
+I have previously received very good criticism regarding my presentation-technique, and I hope I can convey some of it to the other members.
+
+•	**What is my contributions towards the teams use of Scrum?**
+
+The "live" standups were a good idea and we had two of them this week. I feel like Alice The Bot was a great compliment - however we should have perhaps have had one or two standups live per week. 
+
+•	**What is my contribution towards the teams deliverables?**
+
+As previously, answered in retrospective.
