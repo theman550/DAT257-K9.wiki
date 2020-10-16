@@ -141,7 +141,7 @@ Next week is all about the presentation, the app is as functional as it will be 
 
 •	**how can I help someone else, or the entire team, to learn something new?**
 
-I have previously received very good criticism regarding my presentation-technique, and I hope I can convey some of it to the other members.
+I have previously received very positive response regarding my presentation-technique, and I hope I can convey some of it to the other members.
 
 •	**What is my contributions towards the teams use of Scrum?**
 
