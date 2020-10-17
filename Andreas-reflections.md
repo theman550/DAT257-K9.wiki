@@ -113,3 +113,25 @@ Same as the weeks before.
 This week I started with doing some smaller user stories, such as an inactive version of the primary button etc. I then progressed on with the main user story for me this week; an account screen displaying the user's planned- and previous trips. I failed to get it done this sprint because I didn't expect the user story to require that amount of work. I also had a limited amount of time to spend on this course due to other deadlines in other courses.
 
 I design, write, and test the account component. Just the design part alone took a long time to come up with a satisfactory result. If I would place less focus on design and more on the rest maybe I would be done with it this sprint. On the other hand, I wouldn't be satisfied turning in a badly designed component even if fully functional.
+
+**16/10**
+* what do I want to learn or understand better?
+
+Nothing that really came up this week. I've written it before, but I would like to get more into writing efficient tests, and developing according to TDD(test driven development), but there's nothing new this week.
+
+* how can I help someone else, or the entire team, to learn something new?
+
+I think I've increasingly gotten better at collaborating through the means of code reviews and one-on-one discussions. In terms of code reviews, I've put a large part of my time on giving constructive feedback. This week I took on the responsibility for the majority of incoming pull requests. In discussions I mostly clarify points I've written previously, and gave additional advice.
+
+* what is my contribution towards the team’s use of Scrum?
+
+Same as the weeks before.
+
+* what is my contribution towards the team’s deliveries?
+
+I have completed three of my assigned user stories:
+- Written an account screen for users to manage their bookings(with the option to cancel).
+- Implemented a trip's booking functionality.
+- Various design changes, such as increasing the contrast between cards and their background.
+
+Not only that, I've put more time than ever on fixing other group members' code. I've patched together code from various group members. I felt, especially this last week, that I took too much of the burden on myself. I felt that it was too much. At the same time I didn't really see anyone else stepping up to help me. Maybe it's down to the fact that I try to set high standards for myself and the projects that I turn in.
