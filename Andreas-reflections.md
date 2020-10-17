@@ -130,8 +130,8 @@ Same as the weeks before.
 * what is my contribution towards the team’s deliveries?
 
 I have completed three of my assigned user stories:
-- Written an account screen for users to manage their bookings(with the option to cancel).
-- Implemented a trip's booking functionality.
-- Various design changes, such as increasing the contrast between cards and their background.
+Written an account screen for users to manage their bookings(with the option to cancel).
+Implemented a trip's booking functionality.
+Various design changes, such as increasing the contrast between cards and their background.
 
 Not only that, I've put more time than ever on fixing other group members' code. I've patched together code from various group members. I felt, especially this last week, that I took too much of the burden on myself. I felt that it was too much. At the same time I didn't really see anyone else stepping up to help me. Maybe it's down to the fact that I try to set high standards for myself and the projects that I turn in.
