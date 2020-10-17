@@ -22,6 +22,7 @@ I will probably need som helps and feedback regarding test files and other obsta
 **Week 6:**
 * we have discovred in our demo that login page dose not have the same UI as register, and did not follow the standard UI, so i had to redesign login page with new components so it will be similar to our mockup according to the definition of done, in addition to that i added som notification where the users will get more info if they are successfully logged in or there is some issue that require them to rewrite their info
 I have offered help in About page where i suggest some changes to this page, regarding scrum board i have checked tasks, and there was som duplicate tasks, i added a new user story.
+
 **Week 7:**
 * I added a link to login page where you can reach register page through login if the user does not have already account.
 I have helped another team member to improve register page.
