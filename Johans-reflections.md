@@ -1,3 +1,13 @@
+# Week 8
+This week was all about preparing for the presentation and writing on the report. I got really irritated that our presentation got interrupted by Håkan after 5 minutes. We were 7 people who had planned and prepared our presentation and only 2 got to present before Håkan said "thank you". I understand that he needs to listen to a lot of presentations but this was just really disrespectful.
+
+We had a meeting after the presentation to plan the report and delegated who should write what. We hope to have this in by early next week. I think that it is a good reflection to have in order to contemplate what I have learned.
+
+# Week 7
+This week have been all about tying things up. I have focused on creating state for if the user is logged in or not. Based on this state the navbar changes and different pages can be shown. I have also done a spinner that shows on the button each time something loads. I then decided to create the landing page. A lot of time has also been spent on fixing bugs that's related to the communication with the backend.
+
+The problems with the backend this week really opened up my eyes to the value of writing tests. We should have written tests for the backend from the start because that would have saved us a lot of headaches in the end. The authentication did not work at all and we didn't try it until last week. This was not really agile of us and something to be improved upon next time.
+
 # Week 6
 This week I've done the pagination for trips and part of the booking system. I decided to do the pagination from scratch as I've never done it before which was a good lesson. I also looked at a lot of pull requests, trying to give good feedback. 
 
