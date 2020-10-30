@@ -1,6 +1,6 @@
 Vecka 1:
 
-I denna här veckan hade vi möten alla dagar fortum torsdag och jag deltog all möten , lektioner smat övningen som vi hade . Jag började titta på tutorials om frontend och backend för att bestämma vilken del som jag kan ta.Jag bestämde mig att jobba på frontend delen därför att började jag lära mig hur man kan använda HTML & CSS för att skapa ett hemsidas interface. Dessutom varit med alla aktiviteter . Det var roligt att jobba med teamet.
+I denna här veckan hade vi möten alla dagar fortum torsdag och jag deltog all möten , lektioner smat övningen som vi hade . Jag började titta på tutorials om frontend och backend för att bestämma vilken del som jag kan ta. Jag bestämde mig att jobba på frontend delen så  började jag lära mig hur man kan använda HTML & CSS för att skapa ett hemsidas interface. Dessutom varit med alla aktiviteter . Det var roligt att jobba med teamet.
 
 Week 2
 
