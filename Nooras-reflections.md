@@ -80,4 +80,4 @@ During this week, I was very busy with my exams, but I did also my task, which w
 
 week 7:
 
-This week was the last week for our project, all the group was busy to improve our app by fixing some stuffs. I was a bit busy to do about us page which I did it and pushed it by github for review but unfortunately we could not add it to our app since all other were busy with other important tasks higher priorioty, because the lack of time so will skip add it to our app. We were statisfied with the landing page instead of about us page which was rather similar to about us page and give the information about our app.
+This week was the last week for our project, all the group was busy to improve our app by fixing some stuffs. I was a bit busy to do about us page which I did it and pushed it by github for review but unfortunately we could not add it to our app since all other were busy with other important tasks higher priorioty, because the lack of time so we skiped add it to our app. We were statisfied with the landing page instead of about us page which was rather similar to about us page and give the information about our app.
