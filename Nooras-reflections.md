@@ -77,3 +77,7 @@ Moreover, I changed some components which I designed in the beginning with UI co
 week 6:
 
 During this week, I was very busy with my exams, but I did also my task, which was rather easy to do it was about doing a welcome page for our app. I created it and put some information about our app as well as I put logo so the user can get a good concept. But I got some feedback from viewer that this information does not about our apps feature so will keep it as a home page since it was empty page. I will create the welcome page during this weekend and the week after by writing information about our app feature to give the user a good idea about our app. I couldn’t be attending on the Friday's meeting since I have an exam at the same day, so I could not contribute deal with scrum board like pervious weeks. but I will be more active next week. I've learned a about how React handles the error and how I should write text for my components.  
+
+week 7:
+
+This week was the last week for our project, all the group was busy to improve our app by fixing some stuffs. I was a bit busy to do about us page which I did it but unfortunately we could not add it to our app since we all was busy with other important tasks higher priorioty, beacause the lack of time so will skip added it to our app. We settled for with the landing page instead of about us page which was rather similar to about us page and give the information about our app.
